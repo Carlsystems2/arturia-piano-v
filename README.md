@@ -62,3 +62,4 @@ Set your keyboard velocity curve on day one and save it as your default preset. 
 Arturia Piano V is a product of Arturia. Windows is a trademark of Microsoft Corporation. All product names and trademarks are the property of their respective owners; details here reflect one user's experience, not vendor documentation.
 
 <!-- m:d5660013d3 -->
+
